@@ -3,8 +3,6 @@
 
 //Syntax :  Type VariableName(Box Name) =  Value
 
-
-
 void main() {
   //1. String - Text : "Anythinh uder qutoes " or 'text'
 
@@ -37,4 +35,37 @@ void main() {
 
   print(isLoggedIn);
   print(NetflixSub);
+
+  //5 var - Dart firgure out the type by itself
+  var name = "Amit";
+  var agee = 12;
+  var pricee = 49.99;
+
+  print(name);
+  print(agee);
+
+  //6 dynamic (Can change Type) - When Data is from server
+  dynamic data = "Bhumi";
+
+  data = 25;
+
+  data = true;
+
+  print(data);
+
+  //7final (Value cannot change)
+
+  final userId = 101;
+  final email = "abc@gmail.com";
+
+  print(userId);
+  print(email);
+
+  // 8. const (Fixed Forver)
+
+  const AppName = "Instagram";
+  const pi = 3.14;
+
+  print(AppName);
+  print(pi);
 }
